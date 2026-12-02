@@ -677,7 +677,7 @@ local function HandleMessage(message, distribution, sender)
 end
 
 function QuestieServer:PrintStatus(poolId)
-    local addonVersion = GetAddOnMetadata(QuestieCompat.addonName or "Questie-335", "Version") or "unknown"
+    local addonVersion = GetAddOnMetadata(QuestieCompat.addonName or "QuestieAzeroth", "Version") or "unknown"
     Questie:Print("[Server bridge] Client: Questie " .. addonVersion .. "; protocol " .. PROTOCOL_VERSION)
     if serverInfo then
         Questie:Print("[Server bridge] Server: mod-questie-bridge " .. serverInfo.version .. "; protocol "

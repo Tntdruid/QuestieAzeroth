@@ -299,7 +299,7 @@ do
     local controller = s.env.QuestieLoader:ImportModule("TrackerWaypoints")
     for _, name in ipairs(names) do equal(s.utils[name], controller[name], "existing entry point: " .. name) end
     local count, seen = 0, false
-    for line in io.lines("Questie-335.toc") do
+    for line in io.lines("QuestieAzeroth.toc") do
         if line == "Modules\\Tracker\\TrackerWaypoints.lua" then count, seen = count + 1, true
         elseif line == "Modules\\Tracker\\TrackerUtils.lua" then equal(seen, true, "waypoint module loads before utility facade") end
     end

@@ -41,7 +41,7 @@ def main():
     parser.add_argument("--luac", default="luac5.1", help="Lua compiler executable (syntax checks only)")
     args = parser.parse_args()
     visited, lua_files = set(), set()
-    for line in (ROOT / "Questie-335.toc").read_text(encoding="utf-8-sig").splitlines():
+    for line in (ROOT / "QuestieAzeroth.toc").read_text(encoding="utf-8-sig").splitlines():
         line = line.strip()
         if line and not line.startswith("#"):
             collect_lua_files(ROOT / line.replace("\\", "/"), visited, lua_files)

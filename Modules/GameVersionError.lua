@@ -1,15 +1,15 @@
 -- No timers or other dependencies here. This file is loaded
--- by Questie.toc when WoW cannot load Questie-335.toc.
+-- by Questie.toc when WoW cannot load QuestieAzeroth.toc.
 
 -- StaticPopup has very limited width, so text is split to many lines.
 local msg = {
-    "Questie-335 did not load correctly.",
+    "QuestieAzeroth did not load correctly.",
     "The AddOns folder name is likely wrong.",
 
-    "Rename the folder to Questie-335",
-    "so WoW loads Questie-335.toc.",
+    "Rename the folder to QuestieAzeroth",
+    "so WoW loads QuestieAzeroth.toc.",
 
-    "Do not rename Questie-335.toc",
+    "Do not rename QuestieAzeroth.toc",
     "to Questie.toc.",
 }
 

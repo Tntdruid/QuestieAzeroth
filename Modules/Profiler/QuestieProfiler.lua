@@ -173,6 +173,7 @@ local function ShortenStackFrame(stackLine)
     -- left with an ellipsis. Accept both the upstream and 3.3.5 fork folder names so anonymous jobs keep a
     -- short, stable identity on either installation.
     stackLine = string.gsub(stackLine, "[^%[%]]-[Aa]dd[Oo]ns[/\\]+[Qq]uestie%-335[/\\]+", "", 1)
+    stackLine = string.gsub(stackLine, "[^%[%]]-[Aa]dd[Oo]ns[/\\]+[Qq]uestie[Aa]zeroth[/\\]+", "", 1)
     stackLine = string.gsub(stackLine, "[^%[%]]-[Aa]dd[Oo]ns[/\\]+[Qq]uestie[/\\]+", "", 1)
 
     -- The match above still needs the folder marker intact, and for a window of path lengths the ellipsis
@@ -187,12 +188,16 @@ local function ShortenStackFrame(stackLine)
         if lowerFragment == "" or string.sub("addons", -string.len(lowerFragment)) == lowerFragment then
             local strippedPath, questieMatches = string.gsub(afterFragment, "^[Qq]uestie%-335[/\\]+", "")
             if questieMatches == 0 then
+                strippedPath, questieMatches = string.gsub(afterFragment, "^[Qq]uestie[Aa]zeroth[/\\]+", "")
+            end
+            if questieMatches == 0 then
                 strippedPath, questieMatches = string.gsub(afterFragment, "^[Qq]uestie[/\\]+", "")
             end
             if questieMatches > 0 then
                 stackLine = strippedPath
             end
         elseif string.sub("questie-335", -string.len(lowerFragment)) == lowerFragment
+            or string.sub("questieazeroth", -string.len(lowerFragment)) == lowerFragment
             or string.sub("questie", -string.len(lowerFragment)) == lowerFragment then
             stackLine = afterFragment
         end

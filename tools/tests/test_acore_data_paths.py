@@ -46,7 +46,7 @@ def parser_defaults(module_name):
 class AcoreDataPathTests(unittest.TestCase):
     def test_manifest_preserves_early_registration_order(self):
         entries = [line.strip().replace("\\", "/")
-                   for line in (ADDON_ROOT / "Questie-335.toc").read_text(encoding="utf-8-sig").splitlines()
+                   for line in (ADDON_ROOT / "QuestieAzeroth.toc").read_text(encoding="utf-8-sig").splitlines()
                    if line.strip() and not line.lstrip().startswith("#")]
         manifest = (DATA_DIR / "AzerothCore.xml").as_posix()
         self.assertEqual(entries.count(manifest), 1)

@@ -1,4 +1,4 @@
-local questieAddonName = ... or "Questie-335"
+local questieAddonName = ... or "QuestieAzeroth"
 
 ---@class QuestieProfilerPreHook
 local QuestieProfilerPreHook = QuestieLoader:CreateModule("ProfilerPreHook")

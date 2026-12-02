@@ -162,7 +162,7 @@ _CreateOptionsTable = function()
     local advanced_tab = QuestieOptions.tabs.advanced:Initialize()
     coroutine.yield()
     return {
-        name = "Questie-335",
+        name = "QuestieAzeroth",
         handler = Questie,
         type = "group",
         childGroups = "tab",

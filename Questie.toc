@@ -1,7 +1,7 @@
-# This fallback TOC is shown when WoW does not load Questie-335.toc.
-# For this fork, the addon folder must be named Questie-335.
+# This fallback TOC is shown when WoW does not load QuestieAzeroth.toc.
+# For this fork, the addon folder must be named QuestieAzeroth.
 ## Interface: 00000
 ## Title: Questie|cFFFF0000 install folder problem|r
-## Notes: Questie-335 did not load. Rename the Addons folder to Questie-335 so WoW can load Questie-335.toc. Do not rename TOC files.
+## Notes: QuestieAzeroth did not load. Rename the Addons folder to QuestieAzeroth so WoW can load QuestieAzeroth.toc. Do not rename TOC files.
 
 Modules\GameVersionError.lua

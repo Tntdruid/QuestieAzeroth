@@ -51,7 +51,7 @@ local overlay = read("Database/IndividualProgression/IndividualProgression.xml")
 local files = {}
 for name in overlay:gmatch('<Script file="([^"]+)"') do files[#files + 1] = name end
 assert(#files >= 1, "the overlay manifest lists its files")
-assert(read("Questie-335.toc"):find("Database\\AzerothCore\\AzerothCore.xml\n.-Database\\IndividualProgression\\IndividualProgression.xml"),
+assert(read("QuestieAzeroth.toc"):find("Database\\AzerothCore\\AzerothCore.xml\n.-Database\\IndividualProgression\\IndividualProgression.xml"),
     "the overlay loads after the stock AzerothCore corrections")
 
 local manifest = read("Database/AzerothCore/AzerothCore.xml")

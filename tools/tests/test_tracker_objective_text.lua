@@ -129,7 +129,7 @@ equal(formatter.GetAchievementProgressText("Unknown target", 0, 0, ""),
 groups = groups + 1
 
 local entries, seenFormatter = 0, false
-for line in io.lines("Questie-335.toc") do
+for line in io.lines("QuestieAzeroth.toc") do
     local path = line:gsub("\\", "/")
     if path == "Modules/Tracker/TrackerObjectiveText.lua" then
         entries, seenFormatter = entries + 1, true

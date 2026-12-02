@@ -450,12 +450,12 @@ def stamp_toc_version(dump: Path):
     (10.0.1-335-ip20261016) so new corrections are picked up after each regeneration."""
     import datetime
     stamp = datetime.date.fromtimestamp(dump.stat().st_mtime).strftime("%Y%m%d")
-    toc = REPO_ROOT / "Questie-335.toc"
+    toc = REPO_ROOT / "QuestieAzeroth.toc"
     text = toc.read_bytes().decode("utf-8")
     text = re.sub(r"^(## Version: [\d.]+-335)(?:-ip\d+)?", rf"\g<1>-ip{stamp}", text, flags=re.M)
-    text = re.sub(r"^(## Title: Questie-335\|cFF00FF00 v[\d.]+-335)(?:-ip\d+)?", rf"\g<1>-ip{stamp}", text, flags=re.M)
+    text = re.sub(r"^(## Title: QuestieAzeroth\|cFF00FF00 v[\d.]+-335)(?:-ip\d+)?", rf"\g<1>-ip{stamp}", text, flags=re.M)
     toc.write_bytes(text.encode("utf-8"))
-    print(f"Questie-335.toc version suffix: -ip{stamp}")
+    print(f"QuestieAzeroth.toc version suffix: -ip{stamp}")
 
 
 def main():

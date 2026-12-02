@@ -14,7 +14,7 @@ local function loadModule(path, env)
     end
 end
 local files = {}
-for line in io.lines("Questie-335.toc") do
+for line in io.lines("QuestieAzeroth.toc") do
     local path = line:gsub("\\", "/"):match("^%s*(.-)%s*$")
     if path:match("^Modules/Tracker/Sorter/.*%.lua$")
         or path == "Modules/Tracker/TrackerData.lua"

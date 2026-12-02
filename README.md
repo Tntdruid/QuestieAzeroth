@@ -1,4 +1,4 @@
-# Questie-335 for mod-individual-progression
+# QuestieAzeroth: Questie-335 for mod-individual-progression
 
 Questie for WoW 3.3.5a (12340) on an AzerothCore server that runs
 [mod-individual-progression](https://github.com/Grimfeather/mod-individual-progression).
@@ -28,9 +28,16 @@ Aldori15's files are left untouched, so his updates can be merged into this fork
 
 ## Installation
 
-- [Download](https://github.com/Tntdruid/QuestieAzeroth/archive/refs/heads/335.zip) the archive.
-- Extract it into the `Interface/AddOns/` directory. The folder name must be `Questie-335`.
+- With [AddOn Update Tool 3.3.5a](https://github.com/Tntdruid/AddOn-Update-Tool-335a): *+ Add from URL* with
+  `https://github.com/Tntdruid/QuestieAzeroth`, or find QuestieAzeroth under *Browse*.
+- Or [download](https://github.com/Tntdruid/QuestieAzeroth/archive/refs/heads/335.zip) the archive and extract
+  it into the `Interface/AddOns/` directory. The folder name must be `QuestieAzeroth`.
 - Restart WoW. The first login takes a little longer while Questie builds its database.
+
+The addon's folder is called `QuestieAzeroth`, so it is not mistaken for other Questie-335 versions. It was
+`Questie-335` before: after updating, delete the old `Questie-335` folder (QuestieAzeroth says so at login while
+another Questie is enabled), and copy `WTF\Account\<account>\SavedVariables\Questie-335.lua` to `QuestieAzeroth.lua`
+(and the same file in each character's `SavedVariables` folder) to keep your settings.
 
 Without mod-individual-progression on your server, use [Aldori15/Questie](https://github.com/Aldori15/Questie) instead.
 

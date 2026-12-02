@@ -238,7 +238,7 @@ do
     local controller = s.env.QuestieLoader:ImportModule("TrackerVisibility")
     for _, name in ipairs(handlers) do equal(s.tracker[name], controller[name], "public event/option entry point: " .. name) end
     local count, seen = 0, false
-    for line in io.lines("Questie-335.toc") do
+    for line in io.lines("QuestieAzeroth.toc") do
         if line == "Modules\\Tracker\\TrackerVisibility.lua" then count, seen = count + 1, true
         elseif line == "Modules\\Tracker\\QuestieTracker.lua" then equal(seen, true, "visibility module loads before renderer") end
     end

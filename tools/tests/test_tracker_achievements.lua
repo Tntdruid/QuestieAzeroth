@@ -288,7 +288,7 @@ do
         equal(s.tracker[name], s.controller[name], "public entry point preserved: " .. name)
     end
     local count, seen = 0, false
-    for line in io.lines("Questie-335.toc") do
+    for line in io.lines("QuestieAzeroth.toc") do
         if line == "Modules\\Tracker\\TrackerAchievements.lua" then count, seen = count + 1, true
         elseif line == "Modules\\Tracker\\QuestieTracker.lua" then equal(seen, true, "achievement module loads before renderer") end
     end

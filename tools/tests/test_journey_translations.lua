@@ -37,7 +37,7 @@ local function check(key, path)
     end
 end
 local paths = {}
-for path in read("Questie-335.toc"):gmatch("[^\r\n]+") do
+for path in read("QuestieAzeroth.toc"):gmatch("[^\r\n]+") do
     path = path:gsub("\\", "/")
     if path:match("^Modules/Journey/.*%.lua$") or path == "Database/QuestieDB.lua"
         or path == "Modules/Libs/QuestieLib.lua" or path == "Modules/Tooltips/TooltipHandler.lua" then
