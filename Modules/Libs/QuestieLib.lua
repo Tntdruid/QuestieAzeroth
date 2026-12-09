@@ -19,6 +19,21 @@ local addonName = QuestieCompat.addonName or "Questie"
 
 QuestieLib.AddonPath = "Interface\\Addons\\"..addonName.."\\"
 
+-- An icon path saved in the profile (ICON_SLAY and the like) names the addon's folder. After the folder was renamed
+-- from Questie-335 to QuestieAzeroth those paths led nowhere, and the map showed only the glow under each objective.
+-- A path into another Questie folder's Icons is moved to this folder's; any other path is kept as it is.
+function QuestieLib.RelocateIconPath(path)
+    if type(path) ~= "string" then
+        return path
+    end
+    local folder, file = path:match("^[Ii]nterface\\[Aa]dd[Oo]ns\\([^\\]+)\\Icons\\(.+)$")
+    local own = QuestieLib.AddonPath:match("([^\\]+)\\$")
+    if folder and folder ~= own and folder:lower():find("questie", 1, true) then
+        return QuestieLib.AddonPath .. "Icons\\" .. file
+    end
+    return path
+end
+
 local math_abs = math.abs
 local math_sqrt = math.sqrt
 local math_max = math.max

@@ -293,6 +293,12 @@ Questie.ICON_TYPE_CHEST = 23
 
 -- Load icon pathes from SavedVariables or set the default ones
 function Questie:SetIcons()
+    -- Icon paths saved into an old folder (Questie-335) point at this one again: only the glow showed on the map.
+    for key, path in pairs(Questie.db.profile) do
+        if type(key) == "string" and key:find("^ICON_") then
+            Questie.db.profile[key] = QuestieLib.RelocateIconPath(path)
+        end
+    end
     Questie.usedIcons[Questie.ICON_TYPE_SLAY] = Questie.db.profile.ICON_SLAY or Questie.icons["slay"]
     Questie.usedIcons[Questie.ICON_TYPE_LOOT] = Questie.db.profile.ICON_LOOT or Questie.icons["loot"]
     Questie.usedIcons[Questie.ICON_TYPE_EVENT] = Questie.db.profile.ICON_EVENT or Questie.icons["event"]
